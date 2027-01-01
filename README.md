@@ -1,5 +1,7 @@
 # FaultLine
 
+[![CI](https://github.com/Sairitik008/faultline/actions/workflows/ci.yml/badge.svg)](https://github.com/Sairitik008/faultline/actions/workflows/ci.yml)
+
 An Angular shop app plus API, built to be tested by a Playwright framework.
 
 ## Requirements
@@ -28,6 +30,11 @@ npm install
 - `packages/shared` — Shared Zod schemas and TypeScript types
 - `docs` — Project documentation
 - `.agents/skills` — Agent skills
+
+## Deployment
+
+- **Production**: Deploys automatically from `main` to Cloudflare Workers via GitHub Actions (`.github/workflows/ci.yml`) after the `verify` job passes, followed by a smoke test and automatic rollback on failure.
+- **Pull Request Previews**: Planned (not yet implemented).
 
 ## Status
 
