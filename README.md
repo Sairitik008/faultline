@@ -1,13 +1,11 @@
 # FaultLine
 
-[![CI](https://github.com/Sairitik008/faultline/actions/workflows/ci.yml/badge.svg)](https://github.com/Sairitik008/faultline/actions/workflows/ci.yml)
-
-An Angular shop app plus API, built to be tested by a Playwright framework.
+FaultLine is an Angular online shop application with a Cloudflare Worker API. It is being built as a testable foundation for a demo shop.
 
 ## Requirements
 
-- Node.js `22.19.0` (see `.nvmrc`)
-- npm (comes with Node 22.19.0)
+- Node.js 22.19.0
+- npm
 
 ## Setup
 
@@ -17,28 +15,24 @@ npm install
 
 ## Run
 
-- Build the web app: `npm run build`
-- Run the API (serves built web assets and `/api/*`): `npm run dev:api`
-- Run the web dev server: `npm run dev:web`
-- Run typecheck: `npm run typecheck`
-- Run tests: `npm test`
+```bash
+npm run dev:web
+npm run dev:api
+```
+
+The API development server serves the app on port 8787 and exposes `/api/health`.
 
 ## Folder Structure
 
-- `apps/web` — Angular 21 frontend application
-- `apps/api` — Cloudflare Worker API (Hono)
-- `packages/shared` — Shared Zod schemas and TypeScript types
+- `apps/web` — Angular 21 frontend
+- `apps/api` — Hono Cloudflare Worker API
+- `packages/shared` — Shared Zod contracts
 - `docs` — Project documentation
-- `.agents/skills` — Agent skills
-
-## Deployment
-
-- **Production**: Deploys automatically from `main` to Cloudflare Workers via GitHub Actions (`.github/workflows/ci.yml`) after the `verify` job passes, followed by a smoke test and automatic rollback on failure.
-- **Pull Request Previews**: Planned (not yet implemented).
+- `.agents/skills` — Repository agent skills
 
 ## Status
 
-Phase 1 (Foundation) in progress:
-- Implemented: Monorepo workspace, Angular 21 shell, Hono API with `/api/health`, shared Zod health contract, and documentation.
-- Planned: CI/CD, D1 database, authentication, shop UI, Playwright framework, and additional test suites (see `docs/phases.md`).
+Phase 1 (Foundation) exists now: npm workspaces, Angular 21 shell, Hono API, shared Zod health contract, and project documents.
+
+CI/CD, the database, authentication, shop features, Playwright tests, Docker, dashboard features, and polish are planned.
 

@@ -9,13 +9,8 @@ blob-report/
 playwright/.auth/
 .env
 .env.*
-!.env.example
 .dev.vars
 .dev.vars.*
 *.log
 .DS_Store
 Thumbs.db
-docs/
-
-
-docs/
