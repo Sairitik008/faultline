@@ -1,0 +1,19 @@
+{
+  "name": "faultline",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "dev:web": "npm start -w web",
+    "dev:api": "npm run dev -w api",
+    "build": "npm run build -w web",
+    "test": "npm run test -w api && npm run test -w web -- --watch=false",
+    "typecheck": "npm run typecheck -w api"
+  }
+}
+
