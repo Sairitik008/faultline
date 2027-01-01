@@ -32,7 +32,7 @@ The API development server serves the app on port 8787 and exposes `/api/health`
 
 ## Status
 
-Phase 1 (Foundation) exists now: npm workspaces, Angular 21 shell, Hono API, shared Zod health contract, and project documents.
+Phase 2 (CI and first deployment) exists now: CI verifies the project and deploys the Worker on pushes to `main`.
 
-CI/CD, the database, authentication, shop features, Playwright tests, Docker, dashboard features, and polish are planned.
+The database, authentication, shop features, Playwright tests, Docker, dashboard features, and polish are planned.
 
